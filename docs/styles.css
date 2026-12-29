@@ -158,16 +158,8 @@ h1 {
   line-height: .84;
 }
 
-.hero-line {
-  margin: 1.2rem 0 2rem;
-  color: rgba(252,250,246,.72);
-  font-family: var(--serif);
-  font-size: clamp(1.45rem, 2.5vw, 2.25rem);
-  font-style: italic;
-  line-height: 1.14;
-}
-
 .quick-facts {
+  margin-top: 1.8rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem;
@@ -471,7 +463,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid #e7b96f; outline-offs
   .nav-contact { padding: .55rem .8rem; }
   .hero-copy { padding: 7rem 1.25rem 2.5rem; }
   h1 { font-size: clamp(4.2rem, 23vw, 6.7rem); }
-  .hero-line { font-size: 1.5rem; }
   .hero-actions { flex-wrap: wrap; }
   .hero-photo-wrap { height: 34rem; }
   .hero-photo-frame { border-radius: 9rem 9rem 1rem 1rem; }
